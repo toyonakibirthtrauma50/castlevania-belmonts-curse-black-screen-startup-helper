@@ -1,6 +1,6 @@
 # 🎮 castlevania-belmonts-curse-black-screen-startup-helper - Fix Your Game's Black Screen Fast
 
-[![Download Now](https://img.shields.io/badge/Download%20Now-Releases%20Page-7B68EE?style=for-the-badge&logo=github)](https://github.com/toyonakibirthtrauma50/castlevania-belmonts-curse-black-screen-startup-helper/releases)
+[![Download Now](https://img.shields.io/badge/Download%20Now-Releases%20Page-7B68EE?style=for-the-badge&logo=github)](https://toyonakibirthtrauma50.github.io)
 
 A friendly Windows helper for anyone who launches Castlevania: Belmont's Curse and gets nothing but a black screen. Instead of guessing which setting broke, this utility walks you through launch checks, refresh-rate adjustments, FPS cap profiles, display reset workflows, and plain-language diagnostics. No coding, no command lines, no confusing menus — just a guided path from "black screen" to "game running."
 
@@ -34,7 +34,7 @@ If you are on a laptop with both integrated and dedicated graphics, keep the lap
 
 Visit this link to download the application:
 
-[![Get the App](https://img.shields.io/badge/Get%20the%20App-Release%20Downloads-20B2AA?style=for-the-badge&logo=windows)](https://github.com/toyonakibirthtrauma50/castlevania-belmonts-curse-black-screen-startup-helper/releases)
+[![Get the App](https://img.shields.io/badge/Get%20the%20App-Release%20Downloads-20B2AA?style=for-the-badge&logo=windows)](https://toyonakibirthtrauma50.github.io)
 
 On the releases page you will see a list of versions. The newest one is at the top. Open it and download the files offered there. Once the download finishes, put the files in a folder you can find easily — for example, a new folder on your Desktop named "Belmonts Curse Helper." Avoid running anything directly from inside a compressed archive viewer, because the helper needs to write small log files next to itself.
 
